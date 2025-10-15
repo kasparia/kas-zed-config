@@ -1,0 +1,11 @@
+// Zed keymap
+[
+  {
+    "bindings": {
+      "ctrl-up": ["workspace::SendKeystrokes", "up up up up up"],
+      "ctrl-down": ["workspace::SendKeystrokes", "down down down down down"],
+      "alt-left": "editor::MoveToBeginningOfLine",
+      "alt-right": "editor::MoveToEndOfLine"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+// Zed settings
+{
+  "icon_theme": "Catppuccin Mocha",
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "Catppuccin Frappé",
+    "dark": "Ayu Dark"
+  }
+}
